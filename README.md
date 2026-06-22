@@ -1,5 +1,9 @@
 # Network Expansion Decision-Making In The Twin Cities
 
+## Contribution
+
+This paper opens the institutional black box of road-network expansion by documenting how city, county, metropolitan, and state agencies actually identify, evaluate, program, and fund projects. Interview evidence from the Twin Cities reveals the decision rules, intergovernmental dependencies, and practical constraints that convert network needs into built capacity.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2006-07`
